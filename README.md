@@ -504,5 +504,4 @@ Before deploying this application, consider the following:
 
 ## License
 
-Add the license applicable to your repository before publishing or
-distributing this project.
+MIT
